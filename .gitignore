@@ -1,0 +1,23 @@
+# Compiled object files
+*.o
+
+# Executable
+sysmon
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mock test data
+proc/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test runner (development only)
+test_runner.py
